@@ -84,7 +84,7 @@ Expected output:
 
 ![AWS Deploy](img/image2.png)
 
-## Link to Medium Handle
+## Link to Medium Post
 
 https://medium.com/@mabirhire1/once-you-upload-them-81e72054da9e
 

@@ -60,6 +60,7 @@ async def get_profile():
     
         # Successful response
         return {
+            "status": "success",
             "user": {
                 "email": USER_EMAIL,
                 "name": USER_NAME,
