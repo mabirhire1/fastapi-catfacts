@@ -82,6 +82,12 @@ Expected output:
 
 ![Response](img/image1.png)
 
+![AWS Deploy](img/image2.png)
+
+## Link to Medium Handle
+
+https://medium.com/@mabirhire1/once-you-upload-them-81e72054da9e
+
 ## Future Improvements
 
 - Add pytest tests and mocks for Cat Facts API
